@@ -1,6 +1,6 @@
-# 🎭 演出日报 · 2026-12-14（周一）
+# 🎭 演出日报 · 2026-12-15（周二）
 
-**共 131 场 · 覆盖 10 个品类 · 今日新增 1 场**
+**共 135 场 · 覆盖 11 个品类 · 今日新增 4 场**
 
 > 全部演出都在这里，不会因为你不喜欢就藏起来；⭐ 只是把你可能喜欢的排到每组前面。
 
@@ -9,31 +9,31 @@
 
 ## 🎭 话剧（29）
 
-1. [【辰星剧社】 沉浸式RPG互动演《北平404列车》](https://search.damai.cn/search.htm?keyword=%E5%8C%97%E5%B9%B3404%E5%88%97%E8%BD%A6) ｜ 12/14 14:30 ｜ ¥358.0
-2. [【北京必看】《唐朝诡事录之无归路》](https://search.damai.cn/search.htm?keyword=%E5%94%90%E6%9C%9D%E8%AF%A1%E4%BA%8B%E5%BD%95%E4%B9%8B%E6%97%A0%E5%BD%92%E8%B7%AF) ｜ 12/14 14:30 ｜ 价格待定
-3. [小喜鹊欢乐悬疑《包青天之婚宴奇案》](https://search.damai.cn/search.htm?keyword=%E5%8C%85%E9%9D%92%E5%A4%A9%E4%B9%8B%E5%A9%9A%E5%AE%B4%E5%A5%87%E6%A1%88) ｜ 12/14 16:00 ｜ 价格待定
-4. [小喜鹊剧场「突然好想你」音乐现场](https://search.damai.cn/search.htm?keyword=%E5%B0%8F%E5%96%9C%E9%B9%8A%E5%89%A7%E5%9C%BA%E3%80%8C%E7%AA%81%E7%84%B6%E5%A5%BD%E6%83%B3%E4%BD%A0%E3%80%8D%E9%9F%B3%E4%B9%90) ｜ 12/14 17:30 ｜ 价格待定
-5. [北京必看环境式悬疑戏剧](https://search.damai.cn/search.htm?keyword=%E6%B3%95%E5%A4%96%E7%8B%82%E5%BE%92) ｜ 12/14 19:30 ｜ 价格待定
-6. [工体爆笑互动悬疑线下剧场版《无人生还》](https://search.damai.cn/search.htm?keyword=%E6%97%A0%E4%BA%BA%E7%94%9F%E8%BF%98) ｜ 12/14 19:30 ｜ 价格待定
-7. [京味儿话剧《老张的哲学》](https://search.damai.cn/search.htm?keyword=%E8%80%81%E5%BC%A0%E7%9A%84%E5%93%B2%E5%AD%A6) ｜ 12/15 19:30 ｜ 价格待定
-8. [北京人民艺术剧院演出 话剧《悭吝人》](https://search.damai.cn/search.htm?keyword=%E6%82%AD%E5%90%9D%E4%BA%BA) ｜ 12/15 19:30 ｜ 价格待定
-9. [国家大剧院原创话剧《元大都》](https://search.damai.cn/search.htm?keyword=%E5%85%83%E5%A4%A7%E9%83%BD) ｜ 12/15 19:30 ｜ 价格待定
-10. [【地质礼堂】开心麻花惊怂爆笑贺岁《出马》](https://search.damai.cn/search.htm?keyword=%E5%87%BA%E9%A9%AC) ｜ 12/16 19:30 ｜ ¥80.00
-11. [开心麻花西部沉浸式互动喜剧《婚礼大镖客》](https://search.damai.cn/search.htm?keyword=%E5%A9%9A%E7%A4%BC%E5%A4%A7%E9%95%96%E5%AE%A2) ｜ 12/18 19:30 ｜ ¥100.0
-12. [开心麻花首部惊悚爆笑戏剧《开心聊斋·三生沉浸版》](https://search.damai.cn/search.htm?keyword=%E5%BC%80%E5%BF%83%E8%81%8A%E6%96%8B%C2%B7%E4%B8%89%E7%94%9F%E6%B2%89%E6%B5%B8%E7%89%88) ｜ 12/18 19:30 ｜ ¥180.0
-13. [沉浸式话剧](https://search.damai.cn/search.htm?keyword=%E4%BA%AC%E5%9F%8E%E5%A5%87%E5%A6%99%E5%A4%9C) ｜ 12/18 19:30 ｜ 价格待定
-14. [爆款巡演](https://search.damai.cn/search.htm?keyword=%E7%BD%AA%E5%BC%BA%E5%A4%A7%E8%84%91) ｜ 12/18 19:30 ｜ 价格待定
-15. [沉浸式互动亲子戏剧秀《童话镇小演员》](https://search.damai.cn/search.htm?keyword=%E7%AB%A5%E8%AF%9D%E9%95%87%E5%B0%8F%E6%BC%94%E5%91%98) ｜ 12/19 10:30 ｜ ¥129.0
-16. [沉浸式亲子互动科学奇妙秀《尖叫实验室》](https://search.damai.cn/search.htm?keyword=%E5%B0%96%E5%8F%AB%E5%AE%9E%E9%AA%8C%E5%AE%A4) ｜ 12/19 15:00 ｜ ¥99.0
-17. [【北京站】 孟京辉戏剧作品《恋爱的犀牛》](https://search.damai.cn/search.htm?keyword=%E6%81%8B%E7%88%B1%E7%9A%84%E7%8A%80%E7%89%9B) ｜ 12/24 19:30 ｜ 价格待定
-18. [全感官行进式悬疑沉浸话剧《宋美龄耳环丢了》](https://search.damai.cn/search.htm?keyword=%E5%AE%8B%E7%BE%8E%E9%BE%84%E8%80%B3%E7%8E%AF%E4%B8%A2%E4%BA%86) ｜ 12/25 19:30 ｜ 价格待定
-19. [央华版《如梦之梦》](https://search.damai.cn/search.htm?keyword=%E5%A6%82%E6%A2%A6%E4%B9%8B%E6%A2%A6) ｜ 12/26 14:00 ｜ 价格待定
-20. [年度最佳](https://search.damai.cn/search.htm?keyword=%E6%9A%97%E6%B5%81%E6%B6%8C%E5%8A%A8) ｜ 12/02 19:30 ｜ 价格待定
-21. [超口碑行进式沉浸悬疑剧《大明万历蓟州奇案》](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E6%98%8E%E4%B8%87%E5%8E%86%E8%93%9F%E5%B7%9E%E5%A5%87%E6%A1%88) ｜ 12/05 14:30 ｜ 价格待定
-22. [【年度金奖】高口碑必看！现象级光《禁忌的色彩》](https://search.damai.cn/search.htm?keyword=%E7%A6%81%E5%BF%8C%E7%9A%84%E8%89%B2%E5%BD%A9) ｜ 12/11 19:30 ｜ 价格待定
-23. [小柯歌剧《最后的爱人》](https://search.damai.cn/search.htm?keyword=%E6%9C%80%E5%90%8E%E7%9A%84%E7%88%B1%E4%BA%BA) ｜ 12/11 19:30 ｜ 价格待定
-24. [老舍经典话剧《茶馆》](https://search.damai.cn/search.htm?keyword=%E8%8C%B6%E9%A6%86) ｜ 12/11 19:30 ｜ ¥120.00
-25. [【沉浸式必看】解压！猎奇！反转！《患者》](https://search.damai.cn/search.htm?keyword=%E6%82%A3%E8%80%85) ｜ 12/12 14:30 ｜ 价格待定
+1. [京味儿话剧《老张的哲学》](https://search.damai.cn/search.htm?keyword=%E8%80%81%E5%BC%A0%E7%9A%84%E5%93%B2%E5%AD%A6) ｜ 12/15 19:30 ｜ 价格待定
+2. [北京人民艺术剧院演出 话剧《悭吝人》](https://search.damai.cn/search.htm?keyword=%E6%82%AD%E5%90%9D%E4%BA%BA) ｜ 12/15 19:30 ｜ 价格待定
+3. [国家大剧院原创话剧《元大都》](https://search.damai.cn/search.htm?keyword=%E5%85%83%E5%A4%A7%E9%83%BD) ｜ 12/15 19:30 ｜ 价格待定
+4. [【辰星剧社】 沉浸式RPG互动演《北平404列车》](https://search.damai.cn/search.htm?keyword=%E5%8C%97%E5%B9%B3404%E5%88%97%E8%BD%A6) ｜ 12/16 14:30 ｜ ¥358.0
+5. [【北京必看】《唐朝诡事录之无归路》](https://search.damai.cn/search.htm?keyword=%E5%94%90%E6%9C%9D%E8%AF%A1%E4%BA%8B%E5%BD%95%E4%B9%8B%E6%97%A0%E5%BD%92%E8%B7%AF) ｜ 12/16 14:30 ｜ 价格待定
+6. [小喜鹊欢乐悬疑《包青天之婚宴奇案》](https://search.damai.cn/search.htm?keyword=%E5%8C%85%E9%9D%92%E5%A4%A9%E4%B9%8B%E5%A9%9A%E5%AE%B4%E5%A5%87%E6%A1%88) ｜ 12/16 16:00 ｜ 价格待定
+7. [小喜鹊剧场「突然好想你」音乐现场](https://search.damai.cn/search.htm?keyword=%E5%B0%8F%E5%96%9C%E9%B9%8A%E5%89%A7%E5%9C%BA%E3%80%8C%E7%AA%81%E7%84%B6%E5%A5%BD%E6%83%B3%E4%BD%A0%E3%80%8D%E9%9F%B3%E4%B9%90) ｜ 12/16 17:30 ｜ 价格待定
+8. [【年度金奖】高口碑必看！现象级光《禁忌的色彩》](https://search.damai.cn/search.htm?keyword=%E7%A6%81%E5%BF%8C%E7%9A%84%E8%89%B2%E5%BD%A9) ｜ 12/16 19:30 ｜ 价格待定
+9. [【地质礼堂】开心麻花惊怂爆笑贺岁《出马》](https://search.damai.cn/search.htm?keyword=%E5%87%BA%E9%A9%AC) ｜ 12/16 19:30 ｜ ¥80.00
+10. [【沉浸式必看】解压！猎奇！反转！《患者》](https://search.damai.cn/search.htm?keyword=%E6%82%A3%E8%80%85) ｜ 12/16 19:30 ｜ 价格待定
+11. [北京必看环境式悬疑戏剧](https://search.damai.cn/search.htm?keyword=%E6%B3%95%E5%A4%96%E7%8B%82%E5%BE%92) ｜ 12/16 19:30 ｜ 价格待定
+12. [工体爆笑互动悬疑线下剧场版《无人生还》](https://search.damai.cn/search.htm?keyword=%E6%97%A0%E4%BA%BA%E7%94%9F%E8%BF%98) ｜ 12/16 19:30 ｜ 价格待定
+13. [开心麻花西部沉浸式互动喜剧《婚礼大镖客》](https://search.damai.cn/search.htm?keyword=%E5%A9%9A%E7%A4%BC%E5%A4%A7%E9%95%96%E5%AE%A2) ｜ 12/18 19:30 ｜ ¥100.0
+14. [开心麻花首部惊悚爆笑戏剧《开心聊斋·三生沉浸版》](https://search.damai.cn/search.htm?keyword=%E5%BC%80%E5%BF%83%E8%81%8A%E6%96%8B%C2%B7%E4%B8%89%E7%94%9F%E6%B2%89%E6%B5%B8%E7%89%88) ｜ 12/18 19:30 ｜ ¥180.0
+15. [沉浸式话剧](https://search.damai.cn/search.htm?keyword=%E4%BA%AC%E5%9F%8E%E5%A5%87%E5%A6%99%E5%A4%9C) ｜ 12/18 19:30 ｜ 价格待定
+16. [爆款巡演](https://search.damai.cn/search.htm?keyword=%E7%BD%AA%E5%BC%BA%E5%A4%A7%E8%84%91) ｜ 12/18 19:30 ｜ 价格待定
+17. [沉浸式互动亲子戏剧秀《童话镇小演员》](https://search.damai.cn/search.htm?keyword=%E7%AB%A5%E8%AF%9D%E9%95%87%E5%B0%8F%E6%BC%94%E5%91%98) ｜ 12/19 10:30 ｜ ¥129.0
+18. [沉浸式亲子互动科学奇妙秀《尖叫实验室》](https://search.damai.cn/search.htm?keyword=%E5%B0%96%E5%8F%AB%E5%AE%9E%E9%AA%8C%E5%AE%A4) ｜ 12/19 15:00 ｜ ¥99.0
+19. [【北京站】 孟京辉戏剧作品《恋爱的犀牛》](https://search.damai.cn/search.htm?keyword=%E6%81%8B%E7%88%B1%E7%9A%84%E7%8A%80%E7%89%9B) ｜ 12/24 19:30 ｜ 价格待定
+20. [全感官行进式悬疑沉浸话剧《宋美龄耳环丢了》](https://search.damai.cn/search.htm?keyword=%E5%AE%8B%E7%BE%8E%E9%BE%84%E8%80%B3%E7%8E%AF%E4%B8%A2%E4%BA%86) ｜ 12/25 19:30 ｜ 价格待定
+21. [央华版《如梦之梦》](https://search.damai.cn/search.htm?keyword=%E5%A6%82%E6%A2%A6%E4%B9%8B%E6%A2%A6) ｜ 12/26 14:00 ｜ 价格待定
+22. [年度最佳](https://search.damai.cn/search.htm?keyword=%E6%9A%97%E6%B5%81%E6%B6%8C%E5%8A%A8) ｜ 12/02 19:30 ｜ 价格待定
+23. [超口碑行进式沉浸悬疑剧《大明万历蓟州奇案》](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E6%98%8E%E4%B8%87%E5%8E%86%E8%93%9F%E5%B7%9E%E5%A5%87%E6%A1%88) ｜ 12/05 14:30 ｜ 价格待定
+24. [小柯歌剧《最后的爱人》](https://search.damai.cn/search.htm?keyword=%E6%9C%80%E5%90%8E%E7%9A%84%E7%88%B1%E4%BA%BA) ｜ 12/11 19:30 ｜ 价格待定
+25. [老舍经典话剧《茶馆》](https://search.damai.cn/search.htm?keyword=%E8%8C%B6%E9%A6%86) ｜ 12/11 19:30 ｜ ¥120.00
 26. [超口碑行进式沉浸悬疑剧新作——《大宋雄州刺虎奇案》](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E5%AE%8B%E9%9B%84%E5%B7%9E%E5%88%BA%E8%99%8E%E5%A5%87%E6%A1%88) ｜ 12/12 19:00 ｜ 价格待定
 27. [环境式悬疑戏剧《剧场怪谈 · 一夜一生》](https://search.damai.cn/search.htm?keyword=%E5%89%A7%E5%9C%BA%E6%80%AA%E8%B0%88%20%C2%B7%20%E4%B8%80%E5%A4%9C%E4%B8%80%E7%94%9F) ｜ 12/13 15:00 ｜ 价格待定
 28. [大道文化出品 陈佩斯主演话剧《惊梦》](https://search.damai.cn/search.htm?keyword=%E6%83%8A%E6%A2%A6) ｜ 12/31 19:30 ｜ ¥180.0
@@ -41,7 +41,7 @@
 
 ## 🎤 音乐剧（8）
 
-1. [英文原版音乐剧《SIX》](https://search.damai.cn/search.htm?keyword=SIX) ｜ 12/15 19:30 ｜ ¥166.0
+1. [英文原版音乐剧《SIX》](https://search.damai.cn/search.htm?keyword=SIX) ｜ 12/16 19:30 ｜ ¥166.0
 2. [音乐剧奇遇之夜——《马戏之王》](https://search.damai.cn/search.htm?keyword=%E9%A9%AC%E6%88%8F%E4%B9%8B%E7%8E%8B) ｜ 12/19 19:30 ｜ 价格待定
 3. [开心麻花2027贺岁音乐剧《英雄本色》](https://search.damai.cn/search.htm?keyword=%E8%8B%B1%E9%9B%84%E6%9C%AC%E8%89%B2) ｜ 12/24 19:30 ｜ ¥80.0
 4. [限时8折丨百老汇音乐剧明星GALA新年音乐会 北京站](https://search.damai.cn/search.htm?keyword=8%E6%8A%98%E4%B8%A8%E7%99%BE%E8%80%81%E6%B1%87%E9%9F%B3%E4%B9%90%E5%89%A7%E6%98%8E%E6%98%9FGALA%E6%96%B0%E5%B9%B4%E9%9F%B3%E4%B9%90%E4%BC%9A%20%E5%8C%97%E4%BA%AC%E7%AB%99) ｜ 12/24 19:30 ｜ 价格待定
@@ -63,8 +63,8 @@
 
 ## 🎻 音乐会（34）
 
-1. [国家大剧院原创歌剧《渡江1949》](https://search.damai.cn/search.htm?keyword=%E6%B8%A1%E6%B1%9F1949) 🆕 ｜ 12/15 19:30 ｜ 价格待定
-2. [贝多芬第九交响曲“欢乐颂”音乐会](https://search.damai.cn/search.htm?keyword=%E8%B4%9D%E5%A4%9A%E8%8A%AC%E7%AC%AC%E4%B9%9D%E4%BA%A4%E5%93%8D%E6%9B%B2%20%E6%AC%A2%E4%B9%90%E9%A2%82%20%E9%9F%B3%E4%B9%90%E4%BC%9A) ｜ 12/14 19:30 ｜ 价格待定
+1. [赖嘉静、沈洋与国家大剧院管弦乐团室内乐团音乐会](https://search.damai.cn/search.htm?keyword=%E8%B5%96%E5%98%89%E9%9D%99%E3%80%81%E6%B2%88%E6%B4%8B%E4%B8%8E%E5%9B%BD%E5%AE%B6%E5%A4%A7%E5%89%A7%E9%99%A2%E7%AE%A1%E5%BC%A6%E4%B9%90%E5%9B%A2%E5%AE%A4%E5%86%85%E4%B9%90%E5%9B%A2%E9%9F%B3%E4%B9%90%E4%BC%9A) 🆕 ｜ 12/16 19:30 ｜ 价格待定
+2. [国家大剧院原创歌剧《渡江1949》](https://search.damai.cn/search.htm?keyword=%E6%B8%A1%E6%B1%9F1949) ｜ 12/15 19:30 ｜ 价格待定
 3. [「我们的歌」《后来》](https://search.damai.cn/search.htm?keyword=%E5%90%8E%E6%9D%A5) ｜ 12/18 19:30 ｜ 价格待定
 4. [铃儿响叮当——迎圣诞新年亲子烛光音乐会](https://search.damai.cn/search.htm?keyword=%E9%93%83%E5%84%BF%E5%93%8D%E5%8F%AE%E5%BD%93%20%E8%BF%8E%E5%9C%A3%E8%AF%9E%E6%96%B0%E5%B9%B4%E4%BA%B2%E5%AD%90%E7%83%9B%E5%85%89%E9%9F%B3%E4%B9%90%E4%BC%9A) ｜ 12/19 10:30 ｜ 价格待定
 5. [【完整的感动篇章x20首精选曲目《天空之城》](https://search.damai.cn/search.htm?keyword=%E5%A4%A9%E7%A9%BA%E4%B9%8B%E5%9F%8E) ｜ 12/19 14:00 ｜ 价格待定
@@ -106,52 +106,59 @@
 4. [浙江演艺集团 舞剧《栋梁》](https://search.damai.cn/search.htm?keyword=%E6%A0%8B%E6%A2%81) ｜ 01/01 19:00 ｜ ¥100.0
 5. [江西文演-陆川导演作品舞剧《天工开物》](https://search.damai.cn/search.htm?keyword=%E5%A4%A9%E5%B7%A5%E5%BC%80%E7%89%A9) ｜ 01/08 19:30 ｜ 价格待定
 
-## 🥁 戏曲（12）
+## 🥁 戏曲（13）
 
-1. [【金秋特惠】衍晟坊 老北京天桥非遗民俗艺术表演](https://search.damai.cn/search.htm?keyword=%E8%A1%8D%E6%99%9F%E5%9D%8A%20%E8%80%81%E5%8C%97%E4%BA%AC%E5%A4%A9%E6%A1%A5%E9%9D%9E%E9%81%97%E6%B0%91%E4%BF%97%E8%89%BA%E6%9C%AF%E8%A1%A8%E6%BC%94) ｜ 12/14 14:20 ｜ 价格待定
-2. [大型多媒体杂技《绝技秀之蜀国英雄》](https://search.damai.cn/search.htm?keyword=%E7%BB%9D%E6%8A%80%E7%A7%80%E4%B9%8B%E8%9C%80%E5%9B%BD%E8%8B%B1%E9%9B%84) ｜ 12/14 16:10 ｜ 价格待定
-3. [老舍茶馆原创京味综艺演出《四季北京.茶》](https://search.damai.cn/search.htm?keyword=%E5%9B%9B%E5%AD%A3%E5%8C%97%E4%BA%AC.%E8%8C%B6) ｜ 12/14 19:50 ｜ 价格待定
-4. [创新京剧《有戏》](https://search.damai.cn/search.htm?keyword=%E6%9C%89%E6%88%8F) ｜ 12/15 19:00 ｜ 价格待定
-5. [【北京京剧院】每周一剧 京剧《将相和》](https://search.damai.cn/search.htm?keyword=%E5%B0%86%E7%9B%B8%E5%92%8C) ｜ 12/18 19:00 ｜ 价格待定
-6. [【北京】北京曲艺团《北京记忆》](https://search.damai.cn/search.htm?keyword=%E5%8C%97%E4%BA%AC%E8%AE%B0%E5%BF%86) ｜ 12/18 19:30 ｜ 价格待定
-7. [经典折子戏专场：《贵妃醉酒》](https://search.damai.cn/search.htm?keyword=%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92) ｜ 12/19 16:00 ｜ 价格待定
-8. [北京曲艺团&老舍茶馆《鼓曲》](https://search.damai.cn/search.htm?keyword=%E9%BC%93%E6%9B%B2) ｜ 12/20 14:30 ｜ 价格待定
-9. [经典折子戏专场《贵妃醉酒》](https://search.damai.cn/search.htm?keyword=%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92) ｜ 12/20 16:00 ｜ 价格待定
-10. [【北京京剧院】每周一剧 京剧《武松》](https://search.damai.cn/search.htm?keyword=%E6%AD%A6%E6%9D%BE) ｜ 12/25 19:00 ｜ 价格待定
-11. [主角同款经典折子戏《打焦赞》](https://search.damai.cn/search.htm?keyword=%E6%89%93%E7%84%A6%E8%B5%9E) ｜ 12/27 16:00 ｜ 价格待定
-12. [高兴社《京华拾遗》](https://search.damai.cn/search.htm?keyword=%E4%BA%AC%E5%8D%8E%E6%8B%BE%E9%81%97) ｜ 10/15 00:00 ｜ 价格待定
+1. [莎梦大舞台爆笑二人转·北京站](https://search.damai.cn/search.htm?keyword=%E8%8E%8E%E6%A2%A6%E5%A4%A7%E8%88%9E%E5%8F%B0%20%E4%BA%8C%E4%BA%BA%E8%BD%AC%20%E5%8C%97%E4%BA%AC%E7%AB%99) 🆕 ｜ 01/08 20:00 ｜ 价格待定
+2. [【金秋特惠】衍晟坊 老北京天桥非遗民俗艺术表演](https://search.damai.cn/search.htm?keyword=%E8%A1%8D%E6%99%9F%E5%9D%8A%20%E8%80%81%E5%8C%97%E4%BA%AC%E5%A4%A9%E6%A1%A5%E9%9D%9E%E9%81%97%E6%B0%91%E4%BF%97%E8%89%BA%E6%9C%AF%E8%A1%A8%E6%BC%94) ｜ 12/16 14:20 ｜ 价格待定
+3. [大型多媒体杂技《绝技秀之蜀国英雄》](https://search.damai.cn/search.htm?keyword=%E7%BB%9D%E6%8A%80%E7%A7%80%E4%B9%8B%E8%9C%80%E5%9B%BD%E8%8B%B1%E9%9B%84) ｜ 12/16 16:10 ｜ 价格待定
+4. [创新京剧《有戏》](https://search.damai.cn/search.htm?keyword=%E6%9C%89%E6%88%8F) ｜ 12/16 19:00 ｜ 价格待定
+5. [老舍茶馆原创京味综艺演出《四季北京.茶》](https://search.damai.cn/search.htm?keyword=%E5%9B%9B%E5%AD%A3%E5%8C%97%E4%BA%AC.%E8%8C%B6) ｜ 12/16 19:50 ｜ 价格待定
+6. [【北京京剧院】每周一剧 京剧《将相和》](https://search.damai.cn/search.htm?keyword=%E5%B0%86%E7%9B%B8%E5%92%8C) ｜ 12/18 19:00 ｜ 价格待定
+7. [【北京】北京曲艺团《北京记忆》](https://search.damai.cn/search.htm?keyword=%E5%8C%97%E4%BA%AC%E8%AE%B0%E5%BF%86) ｜ 12/18 19:30 ｜ 价格待定
+8. [经典折子戏专场：《贵妃醉酒》](https://search.damai.cn/search.htm?keyword=%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92) ｜ 12/19 16:00 ｜ 价格待定
+9. [北京曲艺团&老舍茶馆《鼓曲》](https://search.damai.cn/search.htm?keyword=%E9%BC%93%E6%9B%B2) ｜ 12/20 14:30 ｜ 价格待定
+10. [经典折子戏专场《贵妃醉酒》](https://search.damai.cn/search.htm?keyword=%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92) ｜ 12/20 16:00 ｜ 价格待定
+11. [【北京京剧院】每周一剧 京剧《武松》](https://search.damai.cn/search.htm?keyword=%E6%AD%A6%E6%9D%BE) ｜ 12/25 19:00 ｜ 价格待定
+12. [主角同款经典折子戏《打焦赞》](https://search.damai.cn/search.htm?keyword=%E6%89%93%E7%84%A6%E8%B5%9E) ｜ 12/27 16:00 ｜ 价格待定
+13. [高兴社《京华拾遗》](https://search.damai.cn/search.htm?keyword=%E4%BA%AC%E5%8D%8E%E6%8B%BE%E9%81%97) ｜ 10/15 00:00 ｜ 价格待定
 
-## 😄 喜剧（20）
+## 🎧 小型现场（2）
 
-1. [北京夺命连环局沉浸式爆笑喜剧《乌龙笑探》](https://search.damai.cn/search.htm?keyword=%E4%B9%8C%E9%BE%99%E7%AC%91%E6%8E%A2) ｜ 12/14 16:30 ｜ ¥88.0
-2. [惊讶喜剧丨周末综艺卡司领衔精品秀丨周中开放麦丨老牌优质俱乐部不踩雷高复购丨东四](https://search.damai.cn/search.htm?keyword=%E6%83%8A%E8%AE%B6%E5%96%9C%E5%89%A7%E4%B8%A8%20%E9%A2%86%E8%A1%94%20%E7%A7%80%E4%B8%A8%E5%91%A8%E4%B8%AD%E5%BC%80%E6%94%BE%E9%BA%A6%E4%B8%A8%E8%80%81%E7%89%8C%E4%BC%98%E8%B4%A8%E4%BF%B1%E4%B9%90%E9%83%A8%E4%B8%8D%E8%B8%A9) ｜ 12/14 18:00 ｜ ¥48.00
-3. [【火家瓦社】评书连播丨五书齐开—国潮故事每日打卡丨精彩爆笑来袭](https://search.damai.cn/search.htm?keyword=%E8%AF%84%E4%B9%A6%E8%BF%9E%E6%92%AD%E4%B8%A8%E4%BA%94%E4%B9%A6%E9%BD%90%E5%BC%80%20%E5%9B%BD%E6%BD%AE%E6%95%85%E4%BA%8B%E6%AF%8F%E6%97%A5%E6%89%93%E5%8D%A1%E4%B8%A8%E7%B2%BE%E5%BD%A9%20%E6%9D%A5%E8%A2%AD) ｜ 12/14 19:00 ｜ 价格待定
-4. [第九届单立人原创喜剧大赛-北京站预选赛「12月14-12月17日」](https://search.damai.cn/search.htm?keyword=%E7%AC%AC%E4%B9%9D%E5%B1%8A%E5%8D%95%E7%AB%8B%E4%BA%BA%E5%8E%9F%E5%88%9B%E5%96%9C%E5%89%A7%E5%A4%A7%E8%B5%9B%20%E5%8C%97%E4%BA%AC%E7%AB%99%E9%A2%84%E9%80%89%E8%B5%9B%E3%80%8C12%E6%9C%8814%20) ｜ 12/14 19:30 ｜ 价格待定
-5. [猫头鹰喜剧](https://search.damai.cn/search.htm?keyword=%E7%8C%AB%E5%A4%B4%E9%B9%B0%E5%96%9C%E5%89%A7) ｜ 12/14 20:00 ｜ 价格待定
-6. [德云社相声大会-北京学院路德云社](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E5%8C%97%E4%BA%AC%E5%AD%A6%E9%99%A2%E8%B7%AF%E5%BE%B7%E4%BA%91%E7%A4%BE) ｜ 12/15 19:00 ｜ ¥160.0
-7. [德云社相声大会——三里屯德云社剧场](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E4%B8%89%E9%87%8C%E5%B1%AF%E5%BE%B7%E4%BA%91%E7%A4%BE%E5%89%A7%E5%9C%BA) ｜ 12/15 19:30 ｜ ¥160.0
-8. [「上新必看」国内首档机关mapping融合式惊悚喜剧【诡笑楼】<三里屯工体>](https://search.damai.cn/search.htm?keyword=%E3%80%8C%E4%B8%8A%E6%96%B0%20%E3%80%8D%E5%9B%BD%E5%86%85%E9%A6%96%E6%A1%A3%E6%9C%BA%E5%85%B3mapping%E8%9E%8D%E5%90%88%E5%BC%8F%E6%83%8A%E6%82%9A%E5%96%9C%E5%89%A7%20) ｜ 12/16 19:30 ｜ ¥99.0
-9. [喜番喜剧](https://search.damai.cn/search.htm?keyword=%E5%96%9C%E7%95%AA%E5%96%9C%E5%89%A7) ｜ 12/16 20:00 ｜ 价格待定
-10. [【年度爆剧】开心麻花大型宫廷舞台《甄嬛传》](https://search.damai.cn/search.htm?keyword=%E7%94%84%E5%AC%9B%E4%BC%A0) ｜ 12/18 19:30 ｜ ¥180.0
-11. [孟川脱口秀专场《好不好》](https://search.damai.cn/search.htm?keyword=%E5%A5%BD%E4%B8%8D%E5%A5%BD) ｜ 12/18 19:30 ｜ ¥120.0
-12. [开心麻花全男班沉浸心动大秀《午夜调查局》](https://search.damai.cn/search.htm?keyword=%E5%8D%88%E5%A4%9C%E8%B0%83%E6%9F%A5%E5%B1%80) ｜ 12/18 19:30 ｜ ¥100.0
+1. [与安达Live漫游 安达组合2026巡演（北京站）](https://search.damai.cn/search.htm?keyword=%E4%B8%8E%E5%AE%89%E8%BE%BE%20%E6%BC%AB%E6%B8%B8%20%E5%AE%89%E8%BE%BE%E7%BB%84%E5%90%882026%E5%B7%A1%E6%BC%94%20%E5%8C%97%E4%BA%AC%E7%AB%99) 🆕 ｜ 12/19 19:00 ｜ 价格待定
+2. [贰佰2026「贰话不说」巡演-北京站](https://search.damai.cn/search.htm?keyword=%E8%B4%B0%E4%BD%B02026%E3%80%8C%E8%B4%B0%E8%AF%9D%E4%B8%8D%E8%AF%B4%E3%80%8D%E5%B7%A1%E6%BC%94%20%E5%8C%97%E4%BA%AC%E7%AB%99) 🆕 ｜ 01/17 20:00 ｜ ¥178.00
+
+## 😄 喜剧（21）
+
+1. [北京夺命连环局沉浸式爆笑喜剧《乌龙笑探》](https://search.damai.cn/search.htm?keyword=%E4%B9%8C%E9%BE%99%E7%AC%91%E6%8E%A2) ｜ 12/16 16:30 ｜ ¥88.0
+2. [惊讶喜剧丨周末综艺卡司领衔精品秀丨周中开放麦丨老牌优质俱乐部不踩雷高复购丨东四](https://search.damai.cn/search.htm?keyword=%E6%83%8A%E8%AE%B6%E5%96%9C%E5%89%A7%E4%B8%A8%20%E9%A2%86%E8%A1%94%20%E7%A7%80%E4%B8%A8%E5%91%A8%E4%B8%AD%E5%BC%80%E6%94%BE%E9%BA%A6%E4%B8%A8%E8%80%81%E7%89%8C%E4%BC%98%E8%B4%A8%E4%BF%B1%E4%B9%90%E9%83%A8%E4%B8%8D%E8%B8%A9) ｜ 12/16 18:00 ｜ ¥48.00
+3. [德云社相声大会-北京学院路德云社](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E5%8C%97%E4%BA%AC%E5%AD%A6%E9%99%A2%E8%B7%AF%E5%BE%B7%E4%BA%91%E7%A4%BE) ｜ 12/16 19:00 ｜ ¥160.0
+4. [《错位时空》](https://search.damai.cn/search.htm?keyword=%E9%94%99%E4%BD%8D%E6%97%B6%E7%A9%BA) ｜ 12/16 19:30 ｜ 价格待定
+5. [「上新必看」国内首档机关mapping融合式惊悚喜剧【诡笑楼】<三里屯工体>](https://search.damai.cn/search.htm?keyword=%E3%80%8C%E4%B8%8A%E6%96%B0%20%E3%80%8D%E5%9B%BD%E5%86%85%E9%A6%96%E6%A1%A3%E6%9C%BA%E5%85%B3mapping%E8%9E%8D%E5%90%88%E5%BC%8F%E6%83%8A%E6%82%9A%E5%96%9C%E5%89%A7%20) ｜ 12/16 19:30 ｜ ¥99.0
+6. [德云社相声大会——三里屯德云社剧场](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E4%B8%89%E9%87%8C%E5%B1%AF%E5%BE%B7%E4%BA%91%E7%A4%BE%E5%89%A7%E5%9C%BA) ｜ 12/16 19:30 ｜ ¥160.0
+7. [喜番喜剧](https://search.damai.cn/search.htm?keyword=%E5%96%9C%E7%95%AA%E5%96%9C%E5%89%A7) ｜ 12/16 20:00 ｜ 价格待定
+8. [猫头鹰喜剧](https://search.damai.cn/search.htm?keyword=%E7%8C%AB%E5%A4%B4%E9%B9%B0%E5%96%9C%E5%89%A7) ｜ 12/16 20:00 ｜ 价格待定
+9. [【年度爆剧】开心麻花大型宫廷舞台《甄嬛传》](https://search.damai.cn/search.htm?keyword=%E7%94%84%E5%AC%9B%E4%BC%A0) ｜ 12/18 19:30 ｜ ¥180.0
+10. [孟川脱口秀专场《好不好》](https://search.damai.cn/search.htm?keyword=%E5%A5%BD%E4%B8%8D%E5%A5%BD) ｜ 12/18 19:30 ｜ ¥120.0
+11. [开心麻花全男班沉浸心动大秀《午夜调查局》](https://search.damai.cn/search.htm?keyword=%E5%8D%88%E5%A4%9C%E8%B0%83%E6%9F%A5%E5%B1%80) ｜ 12/18 19:30 ｜ ¥100.0
+12. [南锣鼓巷假日必看《大闹天宫》](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E9%97%B9%E5%A4%A9%E5%AE%AB) ｜ 12/19 10:00 ｜ 价格待定
 13. [东图书场](https://search.damai.cn/search.htm?keyword=%E4%B8%9C%E5%9B%BE%E4%B9%A6%E5%9C%BA) ｜ 12/19 14:00 ｜ 价格待定
 14. [【明星场】开心麻花爆笑奇谈大戏《开心聊斋·三生PLUS》](https://search.damai.cn/search.htm?keyword=%E5%BC%80%E5%BF%83%E8%81%8A%E6%96%8B%C2%B7%E4%B8%89%E7%94%9FPLUS) ｜ 12/19 14:30 ｜ ¥80.0
-15. [爆笑反转沉浸式互动剧《戏楼Ⅱ》](https://search.damai.cn/search.htm?keyword=%E6%88%8F%E6%A5%BC%E2%85%A1) ｜ 12/19 15:30 ｜ ¥99.0
+15. [爆笑反转沉浸式互动剧《戏楼Ⅱ》](https://search.damai.cn/search.htm?keyword=%E6%88%8F%E6%A5%BC2) ｜ 12/19 15:30 ｜ ¥99.0
 16. [单立人DownTown脱口秀](https://search.damai.cn/search.htm?keyword=%E5%8D%95%E7%AB%8B%E4%BA%BADownTown%E8%84%B1%E5%8F%A3%E7%A7%80) ｜ 12/19 16:00 ｜ 价格待定
 17. [北京爆款喜剧《无耻之徒》](https://search.damai.cn/search.htm?keyword=%E6%97%A0%E8%80%BB%E4%B9%8B%E5%BE%92) ｜ 12/08 19:30 ｜ ¥188.0
-18. [《错位时空》](https://search.damai.cn/search.htm?keyword=%E9%94%99%E4%BD%8D%E6%97%B6%E7%A9%BA) ｜ 12/11 19:30 ｜ 价格待定
-19. [沉浸式悬疑惊悚喜剧《镇魔司》](https://search.damai.cn/search.htm?keyword=%E9%95%87%E9%AD%94%E5%8F%B8) ｜ 12/13 15:00 ｜ 价格待定
-20. [童漠男脱口秀专场《寻找王医生·北下关特别版》](https://search.damai.cn/search.htm?keyword=%E5%AF%BB%E6%89%BE%E7%8E%8B%E5%8C%BB%E7%94%9F%C2%B7%E5%8C%97%E4%B8%8B%E5%85%B3%E7%89%B9%E5%88%AB%E7%89%88) ｜ 01/01 19:30 ｜ ¥220.0
+18. [沉浸式悬疑惊悚喜剧《镇魔司》](https://search.damai.cn/search.htm?keyword=%E9%95%87%E9%AD%94%E5%8F%B8) ｜ 12/13 15:00 ｜ 价格待定
+19. [【火家瓦社】评书连播丨五书齐开—国潮故事每日打卡丨精彩爆笑来袭](https://search.damai.cn/search.htm?keyword=%E8%AF%84%E4%B9%A6%E8%BF%9E%E6%92%AD%E4%B8%A8%E4%BA%94%E4%B9%A6%E9%BD%90%E5%BC%80%20%E5%9B%BD%E6%BD%AE%E6%95%85%E4%BA%8B%E6%AF%8F%E6%97%A5%E6%89%93%E5%8D%A1%E4%B8%A8%E7%B2%BE%E5%BD%A9%20%E6%9D%A5%E8%A2%AD) ｜ 12/14 19:00 ｜ 价格待定
+20. [第九届单立人原创喜剧大赛-北京站预选赛「12月14-12月17日」](https://search.damai.cn/search.htm?keyword=%E7%AC%AC%E4%B9%9D%E5%B1%8A%E5%8D%95%E7%AB%8B%E4%BA%BA%E5%8E%9F%E5%88%9B%E5%96%9C%E5%89%A7%E5%A4%A7%E8%B5%9B%20%E5%8C%97%E4%BA%AC%E7%AB%99%E9%A2%84%E9%80%89%E8%B5%9B%E3%80%8C12%E6%9C%8814%20) ｜ 12/14 19:30 ｜ 价格待定
+21. [童漠男脱口秀专场《寻找王医生·北下关特别版》](https://search.damai.cn/search.htm?keyword=%E5%AF%BB%E6%89%BE%E7%8E%8B%E5%8C%BB%E7%94%9F%C2%B7%E5%8C%97%E4%B8%8B%E5%85%B3%E7%89%B9%E5%88%AB%E7%89%88) ｜ 01/01 19:30 ｜ ¥220.0
 
 ## 🎙️ 相声脱口秀（11）
 
-1. [三里屯脱口秀.](https://search.damai.cn/search.htm?keyword=%E4%B8%89%E9%87%8C%E5%B1%AF%E8%84%B1%E5%8F%A3%E7%A7%80) ｜ 12/14 14:00 ｜ ¥30.00
-2. [大笑喜剧三里屯脱口秀](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E7%AC%91%E5%96%9C%E5%89%A7%E4%B8%89%E9%87%8C%E5%B1%AF%E8%84%B1%E5%8F%A3%E7%A7%80) ｜ 12/14 14:00 ｜ ¥30.0
-3. [德云社相声大会-德云社三庆园剧场](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E5%BE%B7%E4%BA%91%E7%A4%BE%E4%B8%89%E5%BA%86%E5%9B%AD%E5%89%A7%E5%9C%BA) ｜ 12/14 14:00 ｜ ¥150.0
-4. [德云社相声大会-德云社广德楼戏园](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E5%BE%B7%E4%BA%91%E7%A4%BE%E5%B9%BF%E5%BE%B7%E6%A5%BC%E6%88%8F%E5%9B%AD) ｜ 12/14 14:00 ｜ ¥150.0
-5. [强推！【前门脱口秀】喜剧部落](https://search.damai.cn/search.htm?keyword=%E5%BC%BA%E6%8E%A8%20%E5%96%9C%E5%89%A7%E9%83%A8%E8%90%BD) ｜ 12/14 19:30 ｜ ¥9.90
-6. [喜剧部落【三里屯爆笑脱口秀】解压脱口秀(全国知名脱口秀演员](https://search.damai.cn/search.htm?keyword=%E5%96%9C%E5%89%A7%E9%83%A8%E8%90%BD%20%E8%84%B1%E5%8F%A3%E7%A7%80%20%E5%85%A8%E5%9B%BD%E7%9F%A5%E5%90%8D%E8%84%B1%E5%8F%A3%E7%A7%80%E6%BC%94%E5%91%98) ｜ 12/14 19:40 ｜ ¥30.00
+1. [三里屯脱口秀.](https://search.damai.cn/search.htm?keyword=%E4%B8%89%E9%87%8C%E5%B1%AF%E8%84%B1%E5%8F%A3%E7%A7%80) ｜ 12/16 14:00 ｜ ¥30.00
+2. [大笑喜剧三里屯脱口秀](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E7%AC%91%E5%96%9C%E5%89%A7%E4%B8%89%E9%87%8C%E5%B1%AF%E8%84%B1%E5%8F%A3%E7%A7%80) ｜ 12/16 14:00 ｜ ¥30.0
+3. [德云社相声大会-德云社三庆园剧场](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E5%BE%B7%E4%BA%91%E7%A4%BE%E4%B8%89%E5%BA%86%E5%9B%AD%E5%89%A7%E5%9C%BA) ｜ 12/16 14:00 ｜ ¥150.0
+4. [德云社相声大会-德云社广德楼戏园](https://search.damai.cn/search.htm?keyword=%E5%BE%B7%E4%BA%91%E7%A4%BE%E7%9B%B8%E5%A3%B0%E5%A4%A7%E4%BC%9A%20%E5%BE%B7%E4%BA%91%E7%A4%BE%E5%B9%BF%E5%BE%B7%E6%A5%BC%E6%88%8F%E5%9B%AD) ｜ 12/16 14:00 ｜ ¥150.0
+5. [强推！【前门脱口秀】喜剧部落](https://search.damai.cn/search.htm?keyword=%E5%BC%BA%E6%8E%A8%20%E5%96%9C%E5%89%A7%E9%83%A8%E8%90%BD) ｜ 12/16 19:30 ｜ ¥9.90
+6. [喜剧部落【三里屯爆笑脱口秀】解压脱口秀(全国知名脱口秀演员](https://search.damai.cn/search.htm?keyword=%E5%96%9C%E5%89%A7%E9%83%A8%E8%90%BD%20%E8%84%B1%E5%8F%A3%E7%A7%80%20%E5%85%A8%E5%9B%BD%E7%9F%A5%E5%90%8D%E8%84%B1%E5%8F%A3%E7%A7%80%E6%BC%94%E5%91%98) ｜ 12/16 19:40 ｜ ¥30.00
 7. [12月25-26日·毛豆脱口秀专《就差一点》](https://search.damai.cn/search.htm?keyword=%E5%B0%B1%E5%B7%AE%E4%B8%80%E7%82%B9) ｜ 12/25 19:30 ｜ 价格待定
 8. [大笑喜剧北京三里屯脱口秀周末精品脱口秀&单口喜剧爆笑天天开心解压LIVE现场](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E7%AC%91%E5%96%9C%E5%89%A7%E5%8C%97%E4%BA%AC%E4%B8%89%E9%87%8C%E5%B1%AF%E8%84%B1%E5%8F%A3%E7%A7%80%20%E8%84%B1%E5%8F%A3%E7%A7%80%20%E5%8D%95%E5%8F%A3%E5%96%9C%E5%89%A7) ｜ 12/03 14:00 ｜ ¥30.0
 9. [【北京】【脱口秀之夜】前门北京坊](https://search.damai.cn/search.htm?keyword=%E5%89%8D%E9%97%A8%E5%8C%97%E4%BA%AC%E5%9D%8A) ｜ 12/07 19:30 ｜ ¥100.00
@@ -164,7 +171,7 @@
 
 ## ✨ 其他（3）
 
-1. [【选座购票】北京刘老根大舞台](https://search.damai.cn/search.htm?keyword=%E5%8C%97%E4%BA%AC%E5%88%98%E8%80%81%E6%A0%B9%E5%A4%A7%E8%88%9E%E5%8F%B0) ｜ 12/14 20:00 ｜ ¥380.0
+1. [【选座购票】北京刘老根大舞台](https://search.damai.cn/search.htm?keyword=%E5%8C%97%E4%BA%AC%E5%88%98%E8%80%81%E6%A0%B9%E5%A4%A7%E8%88%9E%E5%8F%B0) ｜ 12/16 20:00 ｜ ¥380.0
 2. [全景沉浸互动剧场《大真探赵赶鹅》](https://search.damai.cn/search.htm?keyword=%E5%A4%A7%E7%9C%9F%E6%8E%A2%E8%B5%B5%E8%B5%B6%E9%B9%85) ｜ 12/18 19:30 ｜ 价格待定
 3. [苏东坡·音乐诗剧《人生的盛宴》](https://search.damai.cn/search.htm?keyword=%E4%BA%BA%E7%94%9F%E7%9A%84%E7%9B%9B%E5%AE%B4) ｜ 12/19 14:30 ｜ 价格待定
 
