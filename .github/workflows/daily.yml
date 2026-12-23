@@ -1,11 +1,8 @@
 name: 演出日报
 
-# 云端定时：GitHub 的服务器执行，你的电脑关机、断网都不影响。
-# 改推送时间：cron 用 UTC，北京时间减 8 小时。例如北京 20:00 -> '0 12 * * *'。
+# 已暂停自动日报；保留手动启动，以便需要时恢复。
 on:
-  schedule:
-    - cron: '0 1 * * *'   # UTC 01:00 = 北京时间 09:00
-  workflow_dispatch:       # 可在 Actions 页面手动点「Run workflow」立刻测试
+  workflow_dispatch:       # 仅在 Actions 页面主动点击 Run workflow 时运行
 
 permissions:
   contents: write          # 回写演出库 / 喜好 / 日报
